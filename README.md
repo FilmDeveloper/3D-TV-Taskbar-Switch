@@ -8,7 +8,9 @@
 
 It was created to eliminate the hassle of navigating menus or GPU control panels every time you want to switch display formats. With this tool, the controls sit right on your Windows taskbar for instant access.
 
+
 ---
+
 
 ## ⭐ Features
 
@@ -25,7 +27,9 @@ It was created to eliminate the hassle of navigating menus or GPU control panels
 - Minimal configuration.
 - Runs quietly in the background.
 
+
 ---
+
 
 ## 🧠 Why This Tool Exists
 
